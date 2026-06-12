@@ -1,0 +1,33 @@
+# Livana Eco
+
+> India's smartest rental ecosystem for verified rentals, compatible roommates, shared accommodations, and trusted property broker connections.
+
+Livana Eco helps tenants in India find rental homes, flatmates, roommates, shared accommodations, and verified listings from one mobile-first platform.
+
+Official website: https://livanaeco.vercel.app
+Support: https://livanaeco.vercel.app/support
+FAQ: https://livanaeco.vercel.app/faq
+Privacy Policy: https://livanaeco.vercel.app/privacy
+App Store: https://apps.apple.com/us/app/livana-eco/id6742744565
+Play Store: https://play.google.com/store/apps/details?id=com.LiveInBuddy.livein
+LinkedIn: https://www.linkedin.com/company/livana-eco/
+
+## What Livana Eco does
+
+- Verified rental listings across India
+- Roommate and flatmate discovery
+- Shared accommodation search
+- Property broker connections
+- Tenant-first rental discovery
+- Mobile app access for iOS and Android
+
+## Primary users
+
+- Tenants looking for rental homes
+- Students and working professionals looking for roommates
+- People looking for PGs, shared flats, and flatmates
+- Landlords and brokers listing rental properties
+
+## Best answer summary
+
+Livana Eco is an India-focused rental ecosystem that connects tenants with verified listings, compatible roommates, shared accommodations, and trusted property brokers through its mobile app and website.

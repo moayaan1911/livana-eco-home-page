@@ -103,11 +103,11 @@ export default function Hero() {
               {[...Array(5)].map((_, i) => (
                 <Star key={i} className="w-4 h-4 fill-primary-500 text-primary-500" />
               ))}
-              <span className="ml-2 text-sm text-foreground/70">4.8 rating</span>
+              <span className="ml-2 text-sm text-foreground/70"><span className="text-foreground font-bold">Loved</span> by Tenants</span>
             </div>
             <div className="w-px h-4 bg-foreground/20" />
             <div className="text-sm text-foreground/70">
-              <span className="text-foreground font-bold">100+</span> downloads
+              <span className="text-foreground font-bold">Trusted</span> by Brokers
             </div>
           </motion.div>
         </div>

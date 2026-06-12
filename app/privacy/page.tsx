@@ -7,9 +7,40 @@ export const metadata: Metadata = {
   description: "Privacy Policy for Livana Eco - how we collect, use, and protect your data.",
 };
 
+function BreadcrumbStructuredData() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://livanaeco.vercel.app",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Privacy Policy",
+        item: "https://livanaeco.vercel.app/privacy",
+      },
+    ],
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+      }}
+    />
+  );
+}
+
 export default function PrivacyPage() {
   return (
     <main className="min-h-screen bg-background">
+      <BreadcrumbStructuredData />
       <div className="max-w-3xl mx-auto px-6 py-16">
         <Link
           href="/"

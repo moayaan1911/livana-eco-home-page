@@ -27,6 +27,7 @@ export const metadata: Metadata = {
   description:
     "Transform the way India rents. Find shared accommodations, compatible roommates, and verified listings. 65M+ tenants trust Livana Eco for rentals, roommates, and broker connections.",
   applicationName: "Livana Eco",
+  manifest: "/manifest.json",
   keywords: [
     "rental app India",
     "find roommates",
@@ -40,6 +41,13 @@ export const metadata: Metadata = {
     "rent without deposit",
     "verified listings",
     "rental ecosystem",
+    "rental app Delhi",
+    "rental app Mumbai",
+    "rental app Bangalore",
+    "PG roommate app India",
+    "flatmate finder India",
+    "verified rental listings India",
+    "broker rental app India",
   ],
   authors: [{ name: "Livana Eco Team" }],
   creator: "Livana Eco",
@@ -105,12 +113,12 @@ export const metadata: Metadata = {
   // --- ICONS (favicon, apple-touch-icon, etc.) ---
   icons: {
     icon: [
-      { url: "/icon.webp", type: "image/webp", sizes: "512x512" },
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
     ],
     apple: [
-      { url: "/apple-icon.webp", type: "image/webp", sizes: "512x512" },
+      { url: "/apple-icon.png", type: "image/png", sizes: "512x512" },
     ],
-    shortcut: ["/icon.webp"],
+    shortcut: ["/icon.png"],
   },
 
   // --- APP & PWA ---
@@ -144,7 +152,7 @@ export const metadata: Metadata = {
   // --- OTHER META ---
   other: {
     "msapplication-TileColor": "#8D51FF",
-    "msapplication-TileImage": "/icon.webp",
+    "msapplication-TileImage": "/icon.png",
     "msapplication-config": "none",
   },
 };
@@ -163,13 +171,14 @@ function StructuredData() {
         url: "https://livanaeco.vercel.app",
         logo: {
           "@type": "ImageObject",
-          url: "https://livanaeco.vercel.app/icon.webp",
+          url: "https://livanaeco.vercel.app/icon.png",
           width: 512,
           height: 512,
         },
         sameAs: [
           "https://apps.apple.com/us/app/livana-eco/id6742744565",
           "https://play.google.com/store/apps/details?id=com.LiveInBuddy.livein",
+          "https://www.linkedin.com/company/livana-eco/",
         ],
         description:
           "India's smartest rental ecosystem connecting tenants, landlords, and brokers.",
@@ -185,11 +194,6 @@ function StructuredData() {
         name: "Livana Eco",
         publisher: {
           "@id": "https://livanaeco.vercel.app/#organization",
-        },
-        potentialAction: {
-          "@type": "SearchAction",
-          target: "https://livanaeco.vercel.app/search?q={search_term_string}",
-          "query-input": "required name=search_term_string",
         },
       },
       {
@@ -208,21 +212,45 @@ function StructuredData() {
         inLanguage: "en-IN",
       },
       {
+        "@type": "Service",
+        "@id": "https://livanaeco.vercel.app/#rental-service",
+        name: "Rental Housing Discovery Service",
+        serviceType: "Real estate rental listings and roommate matching",
+        provider: {
+          "@id": "https://livanaeco.vercel.app/#organization",
+        },
+        areaServed: {
+          "@type": "Country",
+          name: "India",
+        },
+        audience: {
+          "@type": "Audience",
+          audienceType: "Tenants, roommates, landlords, and property brokers",
+        },
+      },
+      {
         "@type": "SoftwareApplication",
         name: "Livana Eco",
         applicationCategory: "LifestyleApplication",
         operatingSystem: "iOS, Android",
+        areaServed: {
+          "@type": "Country",
+          name: "India",
+        },
+        audience: {
+          "@type": "Audience",
+          audienceType: "Tenants, roommates, landlords, and property brokers in India",
+        },
+        featureList: [
+          "Verified rental listings",
+          "Roommate and flatmate discovery",
+          "Property broker connections",
+          "Shared accommodation search",
+        ],
         offers: {
           "@type": "Offer",
           price: "0",
           priceCurrency: "INR",
-        },
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "4.8",
-          ratingCount: "100",
-          bestRating: "5",
-          worstRating: "1",
         },
         downloadUrl: [
           "https://apps.apple.com/us/app/livana-eco/id6742744565",

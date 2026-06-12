@@ -1,0 +1,27 @@
+{
+  "name": "Livana Eco - India's Smartest Rental Ecosystem",
+  "short_name": "Livana Eco",
+  "description": "Find shared accommodations, compatible roommates, verified rental listings, and trusted property brokers across India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf8ff",
+  "theme_color": "#8D51FF",
+  "orientation": "portrait-primary",
+  "categories": ["lifestyle", "utilities", "business"],
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

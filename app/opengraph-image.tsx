@@ -18,44 +18,42 @@ export default function Image() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          backgroundColor: "#0a0a0a",
-          padding: "40px",
+          backgroundColor: "#faf8ff",
+          padding: "60px",
+          fontFamily: "Inter, sans-serif",
         }}
       >
-        {/* Logo icon */}
+        {/* Logo mark */}
         <div
           style={{
-            width: 80,
-            height: 80,
-            borderRadius: 20,
-            background: "#8D51FF",
+            width: 120,
+            height: 120,
+            borderRadius: 32,
+            marginBottom: 40,
+            boxShadow: "0 20px 60px rgba(141, 81, 255, 0.3)",
+            background: "linear-gradient(135deg, #8D51FF 0%, #B18CFF 100%)",
+            color: "#ffffff",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            marginBottom: 32,
+            fontSize: 56,
+            fontWeight: 900,
+            letterSpacing: "-0.08em",
           }}
         >
-          <span
-            style={{
-              fontSize: 40,
-              color: "white",
-              fontWeight: 900,
-            }}
-          >
-            L
-          </span>
+          LE
         </div>
 
         {/* Title */}
         <div
           style={{
-            fontSize: 64,
+            fontSize: 72,
             fontWeight: 900,
-            color: "#ffffff",
+            color: "#0a0612",
             textAlign: "center",
             lineHeight: 1.1,
-            letterSpacing: "-0.02em",
-            marginBottom: 16,
+            letterSpacing: "-0.03em",
+            marginBottom: 20,
           }}
         >
           Livana Eco
@@ -64,24 +62,38 @@ export default function Image() {
         {/* Subtitle */}
         <div
           style={{
-            fontSize: 28,
+            fontSize: 32,
             fontWeight: 500,
-            color: "#a0a0a0",
+            color: "#8D51FF",
             textAlign: "center",
             lineHeight: 1.4,
             maxWidth: 700,
+            letterSpacing: "-0.01em",
           }}
         >
           India's Smartest Rental Ecosystem
         </div>
 
+        {/* Divider line */}
+        <div
+          style={{
+            width: 80,
+            height: 4,
+            borderRadius: 2,
+            background: "#8D51FF",
+            marginTop: 36,
+            marginBottom: 36,
+          }}
+        />
+
         {/* Tagline */}
         <div
           style={{
-            marginTop: 24,
-            fontSize: 20,
+            fontSize: 24,
             color: "#666666",
             textAlign: "center",
+            maxWidth: 600,
+            lineHeight: 1.5,
           }}
         >
           Find roommates, verified rentals, and trusted brokers
@@ -90,22 +102,24 @@ export default function Image() {
         {/* Rating badge */}
         <div
           style={{
-            marginTop: 32,
+            marginTop: 40,
             display: "flex",
             alignItems: "center",
-            gap: 8,
-            padding: "12px 24px",
+            gap: 12,
+            padding: "14px 28px",
             borderRadius: 100,
-            background: "#1a1a1a",
-            border: "1px solid #333333",
+            background: "#f5f0ff",
+            border: "1.5px solid #e0d4ff",
           }}
         >
-          <span style={{ fontSize: 18, color: "#8D51FF" }}>*****</span>
-          <span style={{ fontSize: 18, color: "#ffffff", fontWeight: 600 }}>
-            4.8 Rating
+          <span style={{ fontSize: 20, color: "#8D51FF" }}>
+            ⭐⭐⭐⭐⭐
           </span>
-          <span style={{ fontSize: 16, color: "#888888" }}>
-            | 100+ Downloads
+          <span style={{ fontSize: 20, color: "#0a0612", fontWeight: 700 }}>
+            Verified Rentals
+          </span>
+          <span style={{ fontSize: 18, color: "#888888" }}>
+            | Roommates | Brokers
           </span>
         </div>
       </div>

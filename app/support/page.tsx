@@ -10,11 +10,42 @@ export const metadata: Metadata = {
 const WHATSAPP_NUMBER = "918828427307";
 const PREBUILT_MESSAGE = "Hi Livana Eco team, I need help with your app. My issue is: ";
 
+function BreadcrumbStructuredData() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://livanaeco.vercel.app",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Support",
+        item: "https://livanaeco.vercel.app/support",
+      },
+    ],
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(jsonLd).replace(/</g, "\u003c"),
+      }}
+    />
+  );
+}
+
 export default function SupportPage() {
   const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(PREBUILT_MESSAGE)}`;
 
   return (
     <main className="min-h-screen bg-background">
+      <BreadcrumbStructuredData />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 lg:py-24">
         <Link
           href="/"

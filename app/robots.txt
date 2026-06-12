@@ -21,3 +21,17 @@ Allow: /
 
 User-Agent: Google-Extended
 Allow: /
+User-Agent: Claude-User
+Allow: /
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: Perplexity-User
+Allow: /
+
+User-Agent: Applebot-Extended
+Allow: /
+
+User-Agent: Bytespider
+Disallow: /
