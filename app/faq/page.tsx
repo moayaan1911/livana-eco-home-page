@@ -1,11 +1,14 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { ChevronLeft, MessageCircle } from "lucide-react";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "FAQ",
-  description: "Frequently asked questions about Livana Eco - India's smartest rental ecosystem.",
-};
+  description:
+    "Answers about Livana Eco - rental services for franchise companies and corporate offices, plus the tenant app for verified listings, roommates and brokers.",
+  path: "/faq",
+});
 
 const faqs = [
   {

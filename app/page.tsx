@@ -1,23 +1,24 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import Problem from "@/components/Problem";
-import Screenshots from "@/components/Screenshots";
-import TenantsSection from "@/components/TenantsSection";
+import Clients from "@/components/Clients";
+import Services from "@/components/Services";
+import WhyPartner from "@/components/WhyPartner";
 import BrokersSection from "@/components/BrokersSection";
-import Footer from "@/components/Footer";
-
 import Testimonials from "@/components/Testimonials";
+import ContactCTA from "@/components/ContactCTA";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
     <main className="relative">
       <Navbar />
       <Hero />
-      <Problem />
-      <Screenshots />
-      <Testimonials />
-      <TenantsSection />
+      <Clients />
+      <Services />
+      <WhyPartner />
       <BrokersSection />
+      <Testimonials />
+      <ContactCTA />
       <Footer />
     </main>
   );

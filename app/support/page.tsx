@@ -1,11 +1,13 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { ChevronLeft, MessageCircle, Linkedin } from "lucide-react";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Support",
   description: "Get support for Livana Eco. Contact us via WhatsApp or LinkedIn.",
-};
+  path: "/support",
+});
 
 const WHATSAPP_NUMBER = "918828427307";
 const PREBUILT_MESSAGE = "Hi Livana Eco team, I need help with your app. My issue is: ";
@@ -44,7 +46,7 @@ export default function SupportPage() {
   const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(PREBUILT_MESSAGE)}`;
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background overflow-x-hidden">
       <BreadcrumbStructuredData />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 lg:py-24">
         <Link
@@ -146,7 +148,7 @@ export default function SupportPage() {
               </svg>
 
               {/* Glow ring */}
-              <div className="absolute inset-0 rounded-full border border-primary/20 animate-ping" style={{ animationDuration: "3s" }} />
+              <div className="absolute inset-0 rounded-full border border-primary/20 animate-pulse" style={{ animationDuration: "3s" }} />
             </div>
           </div>
 

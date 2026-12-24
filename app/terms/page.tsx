@@ -1,11 +1,13 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Terms & Conditions",
-  description: "Terms and Conditions for Livana Eco - the rules and guidelines for using India's smartest rental ecosystem.",
-};
+  description: "Terms and Conditions for Livana Eco - the rules and guidelines for using India's smartest real estate ecosystem.",
+  path: "/terms",
+});
 
 function BreadcrumbStructuredData() {
   const jsonLd = {

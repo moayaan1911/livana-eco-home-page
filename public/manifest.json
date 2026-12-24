@@ -1,26 +1,26 @@
 {
-  "name": "Livana Eco - India's Smartest Rental Ecosystem",
+  "name": "Livana Eco - India's Smartest Real Estate Ecosystem",
   "short_name": "Livana Eco",
-  "description": "Find shared accommodations, compatible roommates, verified rental listings, and trusted property brokers across India.",
+  "description": "Technology-enabled rental platform for franchise companies and corporate offices - tenant sourcing, property management, lease documentation and rental finance across Mumbai and Gujarat.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#faf8ff",
   "theme_color": "#8D51FF",
   "orientation": "portrait-primary",
-  "categories": ["lifestyle", "utilities", "business"],
+  "categories": ["business", "lifestyle", "utilities"],
   "lang": "en-IN",
   "icons": [
     {
       "src": "/icon.png",
-      "sizes": "512x512",
+      "sizes": "480x480",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "/apple-icon.png",
-      "sizes": "512x512",
-      "type": "image/png",
+      "src": "/icon.webp",
+      "sizes": "480x480",
+      "type": "image/webp",
       "purpose": "any"
     }
   ]

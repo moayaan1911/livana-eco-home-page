@@ -2,15 +2,9 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
-
-const links = [
-  { label: "For Tenants", href: "#tenants" },
-  { label: "For Brokers", href: "#brokers" },
-  { label: "App Preview", href: "#preview" },
-  { label: "Reviews", href: "#testimonials" },
-];
+import Link from "next/link";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -38,11 +32,7 @@ export default function Navbar() {
         className="absolute inset-0 bg-background/85 backdrop-blur-xl border-b border-primary-200/50"
       />
       <div className="relative max-w-7xl mx-auto px-6 flex items-center justify-between">
-        <motion.a
-          href="#"
-          className="flex items-center gap-2.5 group"
-          whileHover={{ scale: 1.02 }}
-        >
+        <Link href="/" className="flex items-center gap-2.5 group">
           <div className="relative w-9 h-9 rounded-xl overflow-hidden">
             <Image src="/icon.webp" alt="Livana" fill className="object-cover" />
           </div>
@@ -50,23 +40,23 @@ export default function Navbar() {
             Livana{" "}
             <span style={{ color: "#8D51FF" }}>Eco</span>
           </span>
-        </motion.a>
+        </Link>
 
         {/* Desktop */}
-        <div className="hidden md:flex items-center gap-8">
-          {links.map((l, i) => (
-            <motion.a
-              key={l.label}
-              href={l.href}
-              initial={{ opacity: 0, y: -10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1 + i * 0.05 }}
-              className="text-sm text-foreground/70 hover:text-primary-500 transition-colors relative group"
-            >
-              {l.label}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary-500 group-hover:w-full transition-all duration-300" />
-            </motion.a>
-          ))}
+        <div className="hidden md:flex items-center gap-3">
+          <a
+            href="/#contact"
+            className="px-5 py-2.5 rounded-2xl glass-strong text-foreground text-sm font-semibold hover:shadow-xl hover:shadow-primary-500/20 transition-all"
+          >
+            Contact Us
+          </a>
+          <Link
+            href="/app"
+            className="group inline-flex items-center gap-1.5 px-5 py-2.5 rounded-2xl bg-foreground text-background text-sm font-semibold hover:shadow-xl hover:shadow-primary-500/30 transition-all"
+          >
+            Check out our app
+            <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </Link>
         </div>
 
         {/* Mobile menu btn */}
@@ -84,18 +74,23 @@ export default function Navbar() {
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="md:hidden relative mt-4 mx-6 glass rounded-2xl p-6 space-y-4"
+          className="md:hidden relative mt-4 mx-6 glass rounded-2xl p-5 space-y-3"
         >
-          {links.map((l) => (
-            <a
-              key={l.label}
-              href={l.href}
-              onClick={() => setOpen(false)}
-              className="block text-foreground/80 hover:text-primary-500 transition"
-            >
-              {l.label}
-            </a>
-          ))}
+          <a
+            href="/#contact"
+            onClick={() => setOpen(false)}
+            className="flex items-center justify-center w-full px-5 py-3 rounded-2xl glass-strong text-foreground text-sm font-semibold"
+          >
+            Contact Us
+          </a>
+          <Link
+            href="/app"
+            onClick={() => setOpen(false)}
+            className="flex items-center justify-center gap-1.5 w-full px-5 py-3 rounded-2xl bg-foreground text-background text-sm font-semibold"
+          >
+            Check out our app
+            <ArrowUpRight className="w-4 h-4" />
+          </Link>
         </motion.div>
       )}
     </motion.nav>

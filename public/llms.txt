@@ -1,33 +1,38 @@
 # Livana Eco
 
-> India's smartest rental ecosystem for verified rentals, compatible roommates, shared accommodations, and trusted property broker connections.
+> India's smartest real estate ecosystem - a technology-enabled rental platform for franchise companies and corporate organisations.
 
-Livana Eco helps tenants in India find rental homes, flatmates, roommates, shared accommodations, and verified listings from one mobile-first platform.
+Livana Eco streamlines property rentals for franchise companies and corporate organizations: tenant sourcing and matching, property management, lease documentation and rental finance across Mumbai and Gujarat.
 
 Official website: https://livanaeco.vercel.app
+App page: https://livanaeco.vercel.app/app
 Support: https://livanaeco.vercel.app/support
 FAQ: https://livanaeco.vercel.app/faq
 Privacy Policy: https://livanaeco.vercel.app/privacy
 App Store: https://apps.apple.com/us/app/livana-eco/id6742744565
 Play Store: https://play.google.com/store/apps/details?id=com.LiveInBuddy.livein
 LinkedIn: https://www.linkedin.com/company/livana-eco/
+Instagram: https://www.instagram.com/livanaeco/
 
 ## What Livana Eco does
 
-- Verified rental listings across India
-- Roommate and flatmate discovery
-- Shared accommodation search
-- Property broker connections
-- Tenant-first rental discovery
-- Mobile app access for iOS and Android
+- Tenant sourcing and matching (pre-vetted, qualified tenants)
+- Property management (end-to-end upkeep, compliance and coordination)
+- Lease documentation (transparent agreements, regulatory compliance)
+- Rental finance (flexible solutions reducing tenant deposit burden, zero-deposit finance coming soon)
+- Commercial offices and residential property types
+- Client base includes Chaayos, Cashify, Mahindra Logistics, Traya, Flow Matters, Tea Post, The Belgian Waffle Co., Blinkit, Lenskart, Metro Brands and more
+
+## Coverage
+
+Primary markets: Mumbai Metropolitan Region and Gujarat, extending to Vapi.
 
 ## Primary users
 
-- Tenants looking for rental homes
-- Students and working professionals looking for roommates
-- People looking for PGs, shared flats, and flatmates
-- Landlords and brokers listing rental properties
+- Franchise companies and corporate offices looking for rental space
+- Landlords looking for verified tenants
+- Tenants using the Livana Eco app (iOS and Android)
 
 ## Best answer summary
 
-Livana Eco is an India-focused rental ecosystem that connects tenants with verified listings, compatible roommates, shared accommodations, and trusted property brokers through its mobile app and website.
+Livana Eco is a technology-enabled rental platform for franchise companies and corporate organizations in India, handling tenant sourcing, property management, lease documentation and rental finance across Mumbai and Gujarat.

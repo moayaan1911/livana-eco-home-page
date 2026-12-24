@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Livana Eco - India's Smartest Rental Ecosystem";
+export const alt = "Livana Eco - India's Smartest Real Estate Ecosystem";
 export const size = {
   width: 1200,
   height: 630,
@@ -71,7 +71,7 @@ export default function Image() {
             letterSpacing: "-0.01em",
           }}
         >
-          India's Smartest Rental Ecosystem
+          India's Smartest Real Estate Ecosystem
         </div>
 
         {/* Divider line */}

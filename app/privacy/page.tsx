@@ -1,11 +1,13 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
   description: "Privacy Policy for Livana Eco - how we collect, use, and protect your data.",
-};
+  path: "/privacy",
+});
 
 function BreadcrumbStructuredData() {
   const jsonLd = {

@@ -1,37 +1,48 @@
 User-Agent: *
 Allow: /
 Disallow: /api/
-Disallow: /_next/
-Disallow: /admin/
 
 Sitemap: https://livanaeco.vercel.app/sitemap.xml
 
-# AI crawlers - allow all
+# AI search and answer engines - allowed
 User-Agent: ChatGPT-User
 Allow: /
 
 User-Agent: GPTBot
 Allow: /
 
+User-Agent: OAI-SearchBot
+Allow: /
+
 User-Agent: ClaudeBot
+Allow: /
+
+User-Agent: Claude-User
 Allow: /
 
 User-Agent: PerplexityBot
 Allow: /
 
-User-Agent: Google-Extended
-Allow: /
-User-Agent: Claude-User
-Allow: /
-
-User-Agent: OAI-SearchBot
-Allow: /
-
 User-Agent: Perplexity-User
+Allow: /
+
+User-Agent: Google-Extended
 Allow: /
 
 User-Agent: Applebot-Extended
 Allow: /
 
 User-Agent: Bytespider
-Disallow: /
+Allow: /
+
+User-Agent: Baiduspider
+Allow: /
+
+User-Agent: KimiBot
+Allow: /
+
+User-Agent: QwenBot
+Allow: /
+
+User-Agent: ZhipuBot
+Allow: /

@@ -91,7 +91,7 @@ export default function Testimonials() {
   const row2 = testimonials.slice(2, 5);
 
   return (
-    <section id="testimonials" className="relative py-20 overflow-hidden">
+    <section id="reviews" className="relative py-20 overflow-hidden">
       <div className="absolute inset-0 radial-glow-sm" />
 
       <div className="relative max-w-7xl mx-auto px-6 mb-12">
