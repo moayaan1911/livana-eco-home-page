@@ -89,7 +89,7 @@ The site is built with a **light purple theme** (primary `#8D51FF`), glassmorphi
 
 ### Clients
 
-19+ franchise and corporate brands, including Chaayos, Cashify, Mahindra Logistics, Traya, Flow Matters, Tea Post, The Belgian Waffle Co., Blinkit, Lenskart, Metro Brands, Third Wave Coffee, Wellness Forever, Clove Dental, Theobroma, Orange Health Labs, Indriya by Aditya Birla, Bloom S.G. Highway, Palmonas and Shubham.
+35+ franchise and corporate brands (19 logos shown on the site), including Chaayos, Cashify, Mahindra Logistics, Traya, Flow Matters, Tea Post, The Belgian Waffle Co., Blinkit, Lenskart, Metro Brands, Third Wave Coffee, Wellness Forever, Clove Dental, Theobroma, Orange Health Labs, Indriya by Aditya Birla, Bloom S.G. Highway, Palmonas and Shubham.
 
 ---
 

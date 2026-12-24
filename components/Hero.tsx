@@ -83,7 +83,7 @@ export default function Hero() {
             className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-foreground/70"
           >
             <span>
-              <span className="text-foreground font-bold">19+</span> franchise &amp; corporate brands
+              <span className="text-foreground font-bold">35+</span> franchise &amp; corporate brands
             </span>
             <div className="w-px h-4 bg-foreground/20" />
             <span>

@@ -72,7 +72,7 @@ export default function Clients() {
 
       {/* Row 1 - scrolls left */}
       <div className="relative mb-5">
-        <div className="flex animate-marquee-left">
+        <div className="flex animate-marquee-left" style={{ animationDuration: "15s" }}>
           {[...rowA, ...rowA, ...rowA].map((c, i) => (
             <LogoCard key={`a-${i}`} c={c} />
           ))}
@@ -81,7 +81,7 @@ export default function Clients() {
 
       {/* Row 2 - scrolls right */}
       <div className="relative">
-        <div className="flex animate-marquee-right">
+        <div className="flex animate-marquee-right" style={{ animationDuration: "16s" }}>
           {[...rowB, ...rowB, ...rowB].map((c, i) => (
             <LogoCard key={`b-${i}`} c={c} />
           ))}
