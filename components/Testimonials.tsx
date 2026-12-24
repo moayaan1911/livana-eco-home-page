@@ -116,7 +116,7 @@ export default function Testimonials() {
 
       {/* Row 1 - scrolls left */}
       <div className="relative mb-6">
-        <div className="flex animate-marquee-left">
+        <div className="flex w-max animate-marquee-left">
           {[...row1, ...row1, ...row1].map((t, i) => (
             <TestimonialCard key={`r1-${i}`} t={t} />
           ))}
@@ -125,7 +125,7 @@ export default function Testimonials() {
 
       {/* Row 2 - scrolls right */}
       <div className="relative">
-        <div className="flex animate-marquee-right">
+        <div className="flex w-max animate-marquee-right">
           {[...row2, ...row2, ...row2].map((t, i) => (
             <TestimonialCard key={`r2-${i}`} t={t} />
           ))}

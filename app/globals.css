@@ -132,9 +132,13 @@ html { scroll-behavior: smooth; }
 .animate-marquee-right {
   animation: marquee-right 40s linear infinite;
 }
-.animate-marquee-left:hover,
-.animate-marquee-right:hover {
-  animation-play-state: paused;
+/* Pause on hover only for mouse/trackpad - on touch screens a tap leaves :hover
+   stuck and the marquee stays frozen */
+@media (hover: hover) and (pointer: fine) {
+  .animate-marquee-left:hover,
+  .animate-marquee-right:hover {
+    animation-play-state: paused;
+  }
 }
 
 
